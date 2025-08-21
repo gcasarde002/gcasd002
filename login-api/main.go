@@ -14,7 +14,8 @@ import (
 	_ "github.com/lib/pq"
 	"golang.org/x/crypto/bcrypt"
 )
--- testing--
+
+// testing--
 func main() {
 	// Database connection
 	connStr := "user=postgres password=sar@123 dbname=sample sslmode=disable"
